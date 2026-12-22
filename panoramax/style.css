@@ -1,0 +1,83 @@
+/* Panoramax Nederland  */
+@import url("https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css");
+@import url("https://panoramax.fr/assets/index.82e6d6d1.css");
+:root {
+  --green: #2e50ee;
+  --green-dark: #0d206b;
+  --green-light: #dbe2ff;
+  --text: #283344;
+  --muted: #526078;
+  --background: #f5f8fb;
+  --border: #d9e1f2;
+  --accent: #5b19a8;
+  --panoramax-blue: #2e50ee;
+  --panoramax-navy: #0d206b;
+  --panoramax-lavender: #dbe2ff;
+  --panoramax-purple: #5b19a8;
+}
+* { box-sizing:border-box; }
+body { margin:0; padding:24px 16px; background:var(--background); color:var(--text); font:16px/1.7 system-ui,-apple-system,"Segoe UI",Arial,sans-serif; }
+.outerbox { max-width:1000px; margin:auto; background:white; border:1px solid var(--border); border-radius:14px; overflow:hidden; box-shadow:0 6px 28px #19371e0f; }
+a { color:var(--green-dark); text-underline-offset:3px; }
+a:hover { color:#243f1d; }
+a:focus-visible { outline:3px solid var(--green); outline-offset:4px; }
+.header { background:var(--green-light); padding:22px 36px; }
+.brand { display:flex; align-items:center; justify-content:space-between; gap:20px; color:var(--green-dark); text-decoration:none; font-size:clamp(1.4rem,3.4vw,2rem); font-weight:700; line-height:1.25; }
+.brand img { width:90px; height:auto; flex-shrink:0; }
+.header p { margin:0; color:var(--muted); }
+.main-nav { display:flex; flex-wrap:wrap; gap:4px; padding:10px 24px; border-bottom:1px solid var(--border); }
+.main-nav a { padding:10px 12px; border-radius:6px; font-size:.9rem; font-weight:650; text-decoration:none; }
+.main-nav a:hover { background:var(--green-light); }
+.main-nav a[aria-current="page"] { background:var(--green); color:white; }
+.content { padding:30px 36px 42px; }
+.content section + section { margin-top:36px; }
+h1,h2,h3 { line-height:1.3; }
+h1 { margin:0 0 14px; font-size:clamp(1.7rem,4vw,2.4rem); color:var(--green-dark); }
+h2 { margin:0 0 16px; padding-bottom:9px; border-bottom:1px solid var(--border); font-size:1.45rem; color:var(--green-dark); }
+h3 { margin:0 0 8px; font-size:1.08rem; }
+p { margin:0 0 16px; }
+.content p { max-width:76ch; }
+.intro { padding:10px 0 12px; }
+.intro > p:first-of-type { font-size:1.08rem; }
+.button-primary { display:inline-block; padding:11px 20px; border-radius:7px; background:var(--green); color:white; font-weight:650; text-decoration:none; }
+.button-primary:hover { background:var(--green-dark); color:white; }
+.feature-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.feature { padding:18px; border:1px solid var(--border); border-radius:10px; background:#fafcf9; }
+.feature p { margin:0; color:var(--muted); }
+ul { padding-left:24px; }
+li { margin-bottom:7px; }
+li::marker { color:var(--green); }
+.sponsor { padding:24px; text-align:center; background:#f8faf7; border-top:1px solid var(--border); color:var(--muted); font-size:.9rem; }
+.sponsor p { margin:0 0 8px; }
+.sponsor img { max-width:100%; height:auto; }
+@media(max-width:650px) {
+ body { padding:0; font-size:15.5px; }
+ .outerbox { border:0; border-radius:0; box-shadow:none; }
+ .header { padding:20px; }
+ .brand img { width:68px; }
+ .main-nav { padding:10px 12px; }
+ .main-nav a { flex:1 1 42%; text-align:center; padding:10px 7px; font-size:.85rem; }
+ .content { padding:24px 20px 32px; }
+ .feature-grid { grid-template-columns:1fr; }
+}
+@media(max-width:360px) { .main-nav a { flex-basis:100%; } }
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; } }
+
+
+/* Panoramax blauw, donkerblauw en paars: lokale overrides */
+body { background: #f5f8fb; color: #283344; }
+.header { background: #dbe2ff; border-top: 0; }
+.brand, h1, h2, h3 { color: #0d206b; }
+a { color: #5b19a8; }
+a:hover { color: #361077; }
+a:focus-visible, .button-primary:focus-visible { outline: 3px solid #2e50ee; outline-offset: 3px; }
+.main-nav a { color: #0d206b; }
+.main-nav a:hover { background: #dbe2ff; color: #0d206b; }
+.main-nav a[aria-current="page"], .button-primary, .btn-primary {
+  background: #2e50ee; border-color: #2e50ee; color: #fff; border-radius: 16px;
+}
+.button-primary:hover, .btn-primary:hover { background: #203fc9; border-color: #203fc9; color: #fff; }
+.feature { background: #f5f8ff; border-color: #d9e1f2; }
+.sponsor { background: #0d206b; color: #fff; }
+.sponsor a { color: #fff; }
+li::marker { color: #2e50ee; }
