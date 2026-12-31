@@ -1,31 +1,84 @@
 <!DOCTYPE html>
 <html lang="nl-NL">
 <head>
-	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link href="style.css" rel="stylesheet" type="text/css">
-	<title>OpenStreetMap Nederland</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OpenStreetMap Nederland: ontdek, gebruik en verbeter de vrije wereldkaart.">
+  <title>OpenStreetMap Nederland | De vrije wereldkaart</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="outerbox">
-	<div class="header">
-		<h1><a accesskey="1" href="/">OpenStreetMap Nederland</a> <img src="img/OSMNL-logo.png" alt="Logo van OpenStreetMap Nederland. Een grafische abstracte weergave van een kaart van Nederland, met een vergrootglas boven het rechtermidden. Door het glas zie je een Nederlandse vlag. Onder het land is een het woord Nederland weergegeven alsof het een plaatsnaam-bord is." title="OpenStreetMap Nederland" height="150" width="150" align="right"></h1>
-	</div>
-	<div class="content">
-		<p>Dit is een website met een <a href="https://community.openstreetmap.org/t/kunnen-we-openstreetmap-nl-offline-halen/113729/8">lange geschiedenis</a>. Omdat er vooralsnog niemand is gevonden die duurzaam een  alternatief wil ontwikkelen, hebben we de verouderde website vervangen door deze landingspagina.</p>
-		<h2>Bijdragen</h2>
-		<p><a href="https://www.openstreetmap.org" target="_blank">OpenStreetMap</a> wordt vaak de  <a href="https://www.wikipedia.org" target="_blank" title="Wikipedia">Wikipedia</a> van kaarten genoemd. En niet zonder reden: iedereen kan de kaart bewerken. Een kaart is daarvoor bij uitstek geschikt: omdat er bij geografische informatie vooral <em>feitelijke</em> informatie wordt vastgelegd, kan daarover weinig discussie bestaan. Een weg ligt er of niet: een tussenweg is er niet. Gaat er toch wat mis, bijvoorbeeld met een eigen weg, stuur dan een bericht met foto. We halen de weg dan niet weg, maar markeren het als een prive toegangsweg. Dan moet er natuurlijk wel een bordje bijstaan.</p>
-		<h2>Community</h2>
-		<p>De Nederlandse OpenStreetMap Community is op diverse plekken actief: er is een <a href="https://community.openstreetmap.org/c/communities/nl/43" target="_blank">Nederlandstalige categorie</a> op het community-forum, een Nederlandstalig kanaal op de <a href="https://discord.gg/openstreetmap" target="_blank">OSM World Discord</a>, een <a href="https://telegram.me/osm_nl" target="_blank">Nederlandstalig Telegram-kanaal</a> en een <a href="https://matrix.to/#/#osm-netherlands:matrix.org" target="_blank">Nederlandse Matrix-space</a> waarbij je zowel het Nederlandstalige discord- als telegram-kanaal kunt joinen. Daarnaast heeft OpenStreetMap ook zijn eigen <a href="https://wiki.openstreetmap.org/" target="_blank">Wiki</a> met een <a href="https://wiki.openstreetmap.org/wiki/NL:Hoofdpagina" target="_blank">Nederlandstalig deel</a>. Het beheer en hosting van deze pagina doen we op <a href="https://github.com/osmnl/landingpage" target="_blank">Github</a>.</p>
-		<h2>Contact</h2>
-		<p>Pers wordt geadviseerd contact op te nemen met <a href="mailto:pers@openstreetmap.nl">pers@openstreetmap.nl</a>. De webmaster is bereikbaar via <a href="mailto:webmaster@openstreetmap.nl">webmaster@openstreetmap.nl</a>. Voor donaties (in de vorm van complete data sets, technische- en/of financiële middelen) kun je een e-mail naar <a href="mailto:donaties@openstreetmap.nl">donaties@openstreetmap.nl</a> sturen.</p>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="OpenStreetMap Nederland, naar de homepage">
+      <span>OpenStreetMap <strong>Nederland</strong></span>
+      <img src="img/OSMNL-logo.png" alt="" width="100" height="100">
+    </a>
+    <p>De vrije wereldkaart, gemaakt door iedereen.</p>
+  </header>
 
-		<div class="sponsor">
-			<p align="center">OpenStreetMap.nl wordt technisch ondersteund door:<br />
-			<a href="https://oxilion.nl" target="_blank"><img src="img/Oxilion.png" alt="Bedrijfslogo van Oxilion Internet" title="Oxilion Internet. Obvious!" width="75" height="65"></a></p>
-		</div>
+  <nav class="main-nav" aria-label="Hoofdnavigatie">
+    <a href="over.html">Over OpenStreetMap</a>
+    <a href="gebruiken.html">OSM gebruiken</a>
+    <a href="bijdragen.html">Kaart verbeteren</a>
+    <a href="ondersteunen.html">Ondersteunen</a>
+    <a href="community.html">Community</a>
+  <a href="praktijk.html">Toepassingen</a>
+  </nav>
 
-	</div>
+  <main class="content" id="inhoud">
+    <section class="intro">
+      <h1>Samen brengen we de wereld in kaart</h1>
+      <p>OpenStreetMap (OSM) is een vrije wereldkaart die door mensen over de hele wereld wordt gemaakt en verbeterd. Van fietspaden en wandelroutes tot gebouwen, winkels en natuurgebieden: iedereen kan de kaart gebruiken én helpen verbeteren.</p>
+      <p><a class="button-primary" href="https://www.openstreetmap.org/">Bekijk de kaart <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <section aria-labelledby="ontdek">
+      <h2 id="ontdek">Ontdek OpenStreetMap</h2>
+      <div class="feature-grid">
+        <article class="feature"><h3><a href="over.html">Over OpenStreetMap</a></h3><p>Wat is OpenStreetMap en waarom is een vrije kaart belangrijk?</p></article>
+        <article class="feature"><h3><a href="gebruiken.html">OSM gebruiken</a></h3><p>Bekijk kaarten, ontdek navigatieapps en gebruik open geografische gegevens.</p></article>
+        <article class="feature"><h3><a href="bijdragen.html">Kaart verbeteren</a></h3><p>Ken je een ontbrekend pad of een verkeerd adres? Help de kaart actueler te maken.</p></article>
+        <article class="feature"><h3><a href="ondersteunen.html">Ondersteunen</a></h3><p>Steun de gemeenschap met tijd, kennis, middelen of een donatie.</p></article>
+        <article class="feature"><h3><a href="community.html">Community</a></h3><p>Stel vragen, wissel ideeën uit en ontmoet andere Nederlandse kaartmakers.</p></article>
+        <article class="feature"><h3><a href="praktijk.html">OSM in de praktijk</a></h3><p>Ontdek hoe open kaartgegevens worden gebruikt voor mobiliteit, onderzoek en toepassingen.</p></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="bijdragen-titel">
+      <h2 id="bijdragen-titel">Iedereen kan bijdragen</h2>
+      <p>OpenStreetMap wordt vaak de Wikipedia van kaarten genoemd. Je hoeft geen specialist te zijn om mee te doen. Met je kennis van de eigen omgeving kun je al een verschil maken. Begin bijvoorbeeld met het toevoegen van een ontbrekende voorziening of het corrigeren van een fout.</p>
+      <p><a href="https://wiki.openstreetmap.org/wiki/NL:Beginners%27_guide">Lees de handleiding voor beginners</a>.</p>
+    </section>
+
+    <section aria-labelledby="community-titel">
+      <h2 id="community-titel">De Nederlandse community</h2>
+      <p>Ook in Nederland werken vrijwilligers samen aan een betere kaart. Je kunt vragen stellen, ervaringen delen en andere bijdragers ontmoeten via:</p>
+      <ul>
+        <li><a href="https://community.openstreetmap.org/c/communities/nl/43">Het Nederlandstalige communityforum</a></li>
+        <li><a href="https://discord.gg/openstreetmap">OSM World Discord</a></li>
+        <li><a href="https://telegram.me/osm_nl">Het Nederlandstalige Telegram-kanaal</a></li>
+        <li><a href="https://matrix.to/#/#osm-netherlands:matrix.org">De Nederlandse Matrix-space</a></li>
+        <li><a href="https://wiki.openstreetmap.org/wiki/NL:Hoofdpagina">De Nederlandstalige OpenStreetMap Wiki</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contact-titel">
+      <h2 id="contact-titel">Contact en ondersteuning</h2>
+      <p>Voor algemene vragen kun je terecht op het communityforum. Voor andere onderwerpen zijn er deze contactadressen:</p>
+      <ul>
+        <li>Pers: <a href="mailto:pers@openstreetmap.nl">pers@openstreetmap.nl</a></li>
+        <li>Websitebeheer: <a href="mailto:webmaster@openstreetmap.nl">webmaster@openstreetmap.nl</a></li>
+        <li>Donaties en ondersteuning: <a href="mailto:donaties@openstreetmap.nl">donaties@openstreetmap.nl</a></li>
+      </ul>
+      <p>De broncode van deze website staat op <a href="https://github.com/osmnl/landingpage">GitHub</a>.</p>
+    </section>
+  </main>
+
+  <footer class="sponsor">
+    <p>OpenStreetMap.nl wordt technisch ondersteund door:</p>
+    <a href="https://oxilion.nl"><img src="img/Oxilion.png" alt="Oxilion Internet" width="75" height="65"></a>
+  </footer>
 </div>
 </body>
 </html>
