@@ -1,0 +1,23 @@
+name: Validate HTML & CSS
+
+on:
+  pull_request:
+  workflow_dispatch: # manual run
+
+permissions:
+  contents: read
+
+jobs:
+  htmlcss:
+    name: Validate HTML & CSS
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash # enables pipefail
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate HTML
+        run: git ls-files -z '*.html' | xargs -0 -r npx --yes --package=vnu-jar vnu --errors-only
+      - name: Validate CSS # run, even if previous step fails
+        if: ${{ !cancelled() }}
+        run: git ls-files -z '*.css' | xargs -0 -r npx --yes --package=vnu-jar vnu --errors-only --css
