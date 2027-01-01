@@ -1,8 +1,8 @@
-name: Validate HTML & CSS
+name: Validate HTML & CSS then run linters
 
 on:
   push:
-    branches: [master]
+    branches: [pr-validator]
   pull_request:
   workflow_dispatch: # manual run
 
@@ -23,3 +23,20 @@ jobs:
       - name: Validate CSS # run, even if previous step fails
         if: ${{ !cancelled() }}
         run: git ls-files -z '*.css' | xargs -0 -r npx --yes --package=vnu-jar vnu --errors-only --css
+
+  lint:
+    name: Lint HTML & CSS
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash # enables pipefail
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install linters
+        id: install
+        run: npm install --no-save htmlhint@1 stylelint@16 stylelint-config-standard@39
+      - name: Lint HTML
+        run: git ls-files -z '*.html' | xargs -0 -r npx htmlhint
+      - name: Lint CSS # run, even if HTML linting fails
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: git ls-files -z '*.css' | xargs -0 -r npx stylelint --config stylelint-config-standard
