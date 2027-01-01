@@ -1,4 +1,4 @@
-name: Validate HTML & CSS then run linters
+name: Check HTML & CSS
 
 on:
   push:
@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 jobs:
-  htmlcss:
+  validate:
     name: Validate HTML & CSS
     runs-on: ubuntu-latest
     defaults:
