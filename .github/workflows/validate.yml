@@ -2,7 +2,7 @@ name: Validate HTML & CSS then run linters
 
 on:
   push:
-    branches: [pr-validator]
+    branches: [master]
   pull_request:
   workflow_dispatch: # manual run
 
